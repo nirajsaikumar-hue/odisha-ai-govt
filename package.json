@@ -1,0 +1,16 @@
+{
+  "name": "odisha-rfp-platform",
+  "version": "4.0.0",
+  "description": "OCAC RFP OCAC-IFITP-PROP-0003-2026-26023 — Odisha Gov AI Platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "crawl": "python crawler/crawl.py",
+    "crawl:site": "python crawler/crawl.py --site",
+    "store:api": "python store/api.py",
+    "migrate": "cd backend && node scripts/migrate.js",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": { "concurrently": "^8.2.2" }
+}

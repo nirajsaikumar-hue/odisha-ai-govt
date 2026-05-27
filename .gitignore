@@ -1,0 +1,9 @@
+node_modules/
+.env
+__pycache__/
+*.pyc
+store/chunks.db
+store/graph.db
+store/documents/
+dist/
+.DS_Store

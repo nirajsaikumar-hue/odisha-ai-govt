@@ -1,0 +1,15 @@
+# Ignore environment variables and secrets
+backend/.env
+backend/.env.example
+
+# Ignore dependency folders
+node_modules/
+frontend/node_modules/
+
+# Ignore log files and databases
+*.log
+crawl.log
+store/chunks.db
+
+# Ignore system-specific files
+.DS_Store

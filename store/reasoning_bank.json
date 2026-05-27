@@ -1,0 +1,556 @@
+{
+  "entries": [
+    {
+      "id": "f0bd176e-5ff5-4481-8518-ee769552b4c6",
+      "queryHash": "1d84e2cbec5c",
+      "queryExample": "how can I apply for income certificate",
+      "category": "certificates",
+      "strategy": {
+        "searchTerms": [
+          "............................................. 133",
+          ".............................................. 133",
+          "............................................ 133"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For certificates queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.841,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-25T15:58:16.583Z",
+      "lastUsed": "2026-05-25T15:58:16.583Z"
+    },
+    {
+      "id": "82591f95-e8b8-4a0e-95d1-169b098de2b2",
+      "queryHash": "4ba0f058ac0a",
+      "queryExample": "How do I apply for KALIA Yojana? What is the benefit amount and eligibility?",
+      "category": "agriculture_scheme",
+      "strategy": {
+        "searchTerms": [
+          "state. The subsidy will be upto INR 50 million or ",
+          "state. The subsidy will be upto INR 50 million or ",
+          "ies in the state. The subsidy will be upto INR 50 "
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For agriculture_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.848,
+      "adminVerified": false,
+      "useCount": 2,
+      "createdAt": "2026-05-25T15:59:26.562Z",
+      "lastUsed": "2026-05-26T06:58:47.825Z"
+    },
+    {
+      "id": "f274dbc3-62b1-4ce4-aa9d-065c20d97c90",
+      "queryHash": "7dce9a8a0ac8",
+      "queryExample": "How to register and get a birth certificate in Odisha?",
+      "category": "welfare_scheme",
+      "strategy": {
+        "searchTerms": [
+          "or in Odisha Department of Information Technology ",
+          "Board, Odisha is available in the website of the S",
+          "'s authorized Collection Centers, Registered disma"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For welfare_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.824,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-25T15:59:39.174Z",
+      "lastUsed": "2026-05-25T15:59:39.174Z"
+    },
+    {
+      "id": "04b4cc18-de4e-48c5-afef-de5e1ee570ad",
+      "queryHash": "3227379596b9",
+      "queryExample": "What are flood relief compensation amounts in Odisha? How to apply?",
+      "category": "disaster_relief",
+      "strategy": {
+        "searchTerms": [
+          "lementation of an approved project and providing t",
+          ",000 Case to case basis These rebates are applicab",
+          "unit. o First 2 anchor investors eligible for addi"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For disaster_relief queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.835,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-25T15:59:52.371Z",
+      "lastUsed": "2026-05-25T15:59:52.371Z"
+    },
+    {
+      "id": "d765a9d6-a4b9-4c05-9765-49e289ed0586",
+      "queryHash": "fe17de5e456e",
+      "queryExample": "How to get income certificate in Odisha? Documents and process.",
+      "category": "certificates",
+      "strategy": {
+        "searchTerms": [
+          "12  Single window for clearance of proposals and ",
+          "unit. o First 2 anchor investors eligible for addi",
+          "or in Odisha Department of Information Technology "
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For certificates queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.849,
+      "adminVerified": false,
+      "useCount": 3,
+      "createdAt": "2026-05-25T16:00:15.164Z",
+      "lastUsed": "2026-05-26T09:32:43.101Z"
+    },
+    {
+      "id": "86117c77-16d8-4447-ba33-2421e322ac7c",
+      "queryHash": "ac40de4a8177",
+      "queryExample": "how many farmers are there in our state",
+      "category": "agriculture_scheme",
+      "strategy": {
+        "searchTerms": [
+          "........................................ 133",
+          "....................................... 133",
+          "......................................... 133"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For agriculture_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.82,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-25T16:00:30.304Z",
+      "lastUsed": "2026-05-25T16:00:30.304Z"
+    },
+    {
+      "id": "87a21884-a86a-401a-85bc-8689834ec560",
+      "queryHash": "7cba1dc1b4be",
+      "queryExample": "male to female ratio",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "Sex Ratio (of population) in Odisha Female with ag",
+          "STATE PROFILE Sl No. Indicator Year Unit Amount/ V",
+          "ce participation rate, though higher than India, h"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 1,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-25T16:00:58.750Z",
+      "lastUsed": "2026-05-25T16:00:58.750Z"
+    },
+    {
+      "id": "64b9f7dd-2f59-4a9b-a9e5-10763325efdf",
+      "queryHash": "455472b522fd",
+      "queryExample": "thank you",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "eedback in preparing an analytical and useful docu",
+          "vement and their valuable suggestions on the desig",
+          "ish Agarwal, I.A.S., Joint Secretary, Sri P.K. Mah"
+        ],
+        "sources": [
+          "odisha.gov.in",
+          "agri.odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 1,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-25T16:01:23.054Z",
+      "lastUsed": "2026-05-25T16:01:23.054Z"
+    },
+    {
+      "id": "d831c798-c238-4d0f-8bf5-d3d7d6e70990",
+      "queryHash": "1cbcbcbf1234",
+      "queryExample": "give me the puri Jagannath Ratha Yatra",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "..................................... 133",
+          "...................................... 133",
+          "........................................ 133"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.808,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:01:59.729Z",
+      "lastUsed": "2026-05-26T06:01:59.729Z"
+    },
+    {
+      "id": "7c8881a3-542a-4c76-848d-0afc16a7f69b",
+      "queryHash": "f168fed63931",
+      "queryExample": "sun temple festival",
+      "category": "welfare_scheme",
+      "strategy": {
+        "searchTerms": [
+          "(Sundergarh district) ► Balasore ► Rayagada",
+          "(Sundergarh district) ► Balasore ► Rayagada",
+          "............................................ 133"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For welfare_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.785,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:03:27.037Z",
+      "lastUsed": "2026-05-26T06:03:27.037Z"
+    },
+    {
+      "id": "c70aae73-94d4-41ba-aa32-ab2908c4b716",
+      "queryHash": "8e692cdcad44",
+      "queryExample": "who build it?",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "ପରିଷଦ, ବୋର୍ଡ ଏବଂ ସ୍ଥାୟୀ କମିଟି ମାନ୍ୟବର ମୁଖ୍ୟମନ୍ତ୍ରୀ",
+          "the state. The subsidy will be upto INR 50 million",
+          "the state. The subsidy will be upto INR 50 million"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.806,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:03:56.986Z",
+      "lastUsed": "2026-05-26T06:03:56.986Z"
+    },
+    {
+      "id": "aa5e3e4b-1f40-4ff0-929a-12c0b0ba45f9",
+      "queryHash": "27220315a8da",
+      "queryExample": "what is esdm in Odisha and provide the statistics",
+      "category": "welfare_scheme",
+      "strategy": {
+        "searchTerms": [
+          "of ESDM Sector in Odisha Report prepared by:",
+          "of ESDM Sector in Odisha Report prepared by:",
+          "including incentives required for the growth of th"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For welfare_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.887,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:06:22.181Z",
+      "lastUsed": "2026-05-26T06:06:22.181Z"
+    },
+    {
+      "id": "0cacb5a9-b880-4dcb-8a16-d450f71f3555",
+      "queryHash": "75c2e3cb1c71",
+      "queryExample": "using the esdm pdf dive me the global electronics production overview",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "13 4. Module I – ESDM industry study and benchmark",
+          "..................................................",
+          ".................................................."
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.881,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:09:04.905Z",
+      "lastUsed": "2026-05-26T06:09:04.905Z"
+    },
+    {
+      "id": "012119c7-3774-4aed-921f-f2eabaf69eec",
+      "queryHash": "e7583d1580ae",
+      "queryExample": "give me from 2010-2013 give me in a tabular format",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "Year 2 30% Year 3 35% Year 4 40% Year 5 45%",
+          "Year 2 30% Year 3 35% Year 4 40% Year 5 45%",
+          "Year 1 25% Year 2 30% Year 3 35% Year 4 40% Year 5"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.844,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:10:33.711Z",
+      "lastUsed": "2026-05-26T06:10:33.711Z"
+    },
+    {
+      "id": "2e582f17-634d-4765-b448-2e9e5d11ed97",
+      "queryHash": "b79d5e41db09",
+      "queryExample": "using the esdm pdf dive me the global electronics production overview from 2010-2013 give me in a ta",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "..................................................",
+          "13 4. Module I – ESDM industry study and benchmark",
+          ".................................................."
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.855,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T06:11:12.792Z",
+      "lastUsed": "2026-05-26T06:11:12.792Z"
+    },
+    {
+      "id": "7b00841a-9036-4cce-b1eb-b584f0c6e112",
+      "queryHash": "49f68a5c8493",
+      "queryExample": "hi",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "ପରିଷଦ, ବୋର୍ଡ ଏବଂ ସ୍ଥାୟୀ କମିଟି ମାନ୍ୟବର ମୁଖ୍ୟମନ୍ତ୍ରୀ",
+          "ପ୍ରତିମୂର୍ତ୍ତିକୁ ପୁଷ୍ପମାଲ୍ୟ ଅର୍ପଣ କରିଛନ୍ତି |",
+          "ପ୍ରତିମୂର୍ତ୍ତିକୁ ପୁଷ୍ପମାଲ୍ୟ ଅର୍ପଣ କରିଛନ୍ତି |"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.8200000000000002,
+      "adminVerified": false,
+      "useCount": 3,
+      "createdAt": "2026-05-26T06:57:33.417Z",
+      "lastUsed": "2026-05-26T09:26:44.465Z"
+    },
+    {
+      "id": "45682fec-413a-4b45-844c-11f43609d83d",
+      "queryHash": "22f969152636",
+      "queryExample": "present population in our state\nand male to female ratio",
+      "category": "welfare_scheme",
+      "strategy": {
+        "searchTerms": [
+          "........................................ 133",
+          "....................................... 133",
+          "...................................... 133"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For welfare_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.838,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T07:11:19.441Z",
+      "lastUsed": "2026-05-26T07:11:19.441Z"
+    },
+    {
+      "id": "a8fa3b78-286a-4af1-9c4f-b226de66d4e4",
+      "queryHash": "ab9674e764cd",
+      "queryExample": "who is the educational minister in 2004",
+      "category": "welfare_scheme",
+      "strategy": {
+        "searchTerms": [
+          ". ct91 1 Principal Secretary to Government P70",
+          "ent of Information Technology Government of Odisha",
+          "ction. ct91 1 Principal Secretary to Government P7"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For welfare_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.776,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T07:11:45.746Z",
+      "lastUsed": "2026-05-26T07:11:45.746Z"
+    },
+    {
+      "id": "5d24bde5-955e-4d21-98e0-6f248a509497",
+      "queryHash": "b908af5b260d",
+      "queryExample": "now?",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "ପରିଷଦ, ବୋର୍ଡ ଏବଂ ସ୍ଥାୟୀ କମିଟି ମାନ୍ୟବର ମୁଖ୍ୟମନ୍ତ୍ରୀ",
+          "ପ୍ରତିମୂର୍ତ୍ତିକୁ ପୁଷ୍ପମାଲ୍ୟ ଅର୍ପଣ କରିଛନ୍ତି |",
+          "ପ୍ରତିମୂର୍ତ୍ତିକୁ ପୁଷ୍ପମାଲ୍ୟ ଅର୍ପଣ କରିଛନ୍ତି |"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.83,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T07:12:01.899Z",
+      "lastUsed": "2026-05-26T07:12:01.899Z"
+    },
+    {
+      "id": "919f0dd6-15cf-4385-a7e6-8d859dbafeaf",
+      "queryHash": "c7ad6cce7534",
+      "queryExample": "when are our next election",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "2024 ► Direct employment generation of 50,000 – 60",
+          "2024 ► Direct employment generation of 50,000 – 60",
+          "Cr by 2024 ► Direct employment generation of 50,00"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.832,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T07:12:30.134Z",
+      "lastUsed": "2026-05-26T07:12:30.134Z"
+    },
+    {
+      "id": "227d398a-dd2a-408a-9fb5-1b203c95396e",
+      "queryHash": "0f37924d3302",
+      "queryExample": "traffic in bhopal",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "rs Year 1 25% Year 2 30% Year 3 35% Year 4 40% Yea",
+          "on, creation of Incubation Centre, Testing Laborat",
+          "turing facilities in the state. The subsidy will b"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.789,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T07:13:15.769Z",
+      "lastUsed": "2026-05-26T07:13:15.769Z"
+    },
+    {
+      "id": "2e0a2d20-2a0a-4219-b0d1-320800c4a740",
+      "queryHash": "8420cfb2b68b",
+      "queryExample": "who is ktr",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "........................................... 133",
+          "............................................. 133",
+          ".............................................. 133"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.786,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T07:13:41.162Z",
+      "lastUsed": "2026-05-26T07:13:41.162Z"
+    },
+    {
+      "id": "6ea3181c-1215-4ea7-8460-e97bd7e7ff70",
+      "queryHash": "71fc49e7788d",
+      "queryExample": "give me the information about the sun temple",
+      "category": "general",
+      "strategy": {
+        "searchTerms": [
+          "(Sundergarh district) ► Balasore ► Rayagada",
+          "(Sundergarh district) ► Balasore ► Rayagada",
+          "Sundergarh district) ► Balasore ► Rayagada"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For general queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.815,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T09:34:27.846Z",
+      "lastUsed": "2026-05-26T09:34:27.846Z"
+    },
+    {
+      "id": "fe571b6a-ef86-42c1-9bae-3ab71680281f",
+      "queryHash": "e7711d9f3b95",
+      "queryExample": "In orissa ESDM give me Indian industry revenue from 2010 to 2015",
+      "category": "welfare_scheme",
+      "strategy": {
+        "searchTerms": [
+          "70% of the industry revenues in 2012 while exports",
+          "16 4.1.3. Indian ESDM industry overviewii ESDM ind",
+          "34 of the total investment (whichever is lower) an"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For welfare_scheme queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.861,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-26T09:39:34.018Z",
+      "lastUsed": "2026-05-26T09:39:34.018Z"
+    },
+    {
+      "id": "b919af43-41c3-4472-8298-677d48f4221b",
+      "queryHash": "09336099265c",
+      "queryExample": "How to apply for new ration card in Odisha?",
+      "category": "food_welfare",
+      "strategy": {
+        "searchTerms": [
+          "ies in the state. The subsidy will be upto INR 50 ",
+          "12  Single window for clearance of proposals and ",
+          "turing facilities in the state. The subsidy will b"
+        ],
+        "sources": [
+          "odisha.gov.in"
+        ],
+        "hint": "For food_welfare queries: check local store first, local store sufficient"
+      },
+      "outcomeRating": 0.838,
+      "adminVerified": false,
+      "useCount": 1,
+      "createdAt": "2026-05-27T06:18:46.328Z",
+      "lastUsed": "2026-05-27T06:18:46.328Z"
+    }
+  ],
+  "version": 1
+}

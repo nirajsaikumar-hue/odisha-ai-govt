@@ -1,0 +1,440 @@
+# GoOdisha AI Platform v4 — Complete Setup Guide
+# RFP No.: OCAC-IFITP-PROP-0003-2026-26023
+# =============================================
+# BEGINNER TO ADVANCED — Every step explained
+
+=============================================================
+PHASE 1: GET IT RUNNING (30 minutes)
+=============================================================
+
+STEP 1 — Install required software (if not already installed)
+--------------------------------------------------------------
+Install Node.js (version 18 or higher):
+  → Go to: https://nodejs.org
+  → Download the "LTS" version
+  → Install it (next, next, finish)
+  → Verify: open Terminal and type: node --version
+
+Install Python (version 3.9 or higher):
+  → Go to: https://python.org/downloads
+  → Download and install
+  → Verify: python3 --version
+
+STEP 2 — Get an OpenAI API key (for development)
+-------------------------------------------------
+  → Go to: https://platform.openai.com/api-keys
+  → Sign up or log in
+  → Click "Create new secret key"
+  → Copy the key (starts with sk-proj-)
+  → Go to: https://platform.openai.com/settings/billing
+  → Add a credit card (even $5 is enough to start)
+
+STEP 3 — Set up the project
+----------------------------
+  Open Terminal. Run these commands one by one:
+
+  cd /path/to/odisha-rfp        ← go into the project folder
+  cd backend
+  cp .env.example .env          ← create config file
+  
+  Open backend/.env in any text editor (TextEdit on Mac, Notepad on Windows)
+  Change this line:
+    OPENAI_API_KEY=sk-proj-your-key-here
+  To:
+    OPENAI_API_KEY=sk-proj-PASTE-YOUR-ACTUAL-KEY-HERE
+  
+  Also set a random admin key (any long random string):
+    ADMIN_API_KEY=odisha-admin-2024-secret
+  
+  Save and close the file.
+
+STEP 4 — Install Node.js dependencies
+--------------------------------------
+  From the project root folder:
+  
+  cd backend && npm install
+  cd ../frontend && npm install
+  cd ..
+
+STEP 5 — Install Python dependencies
+--------------------------------------
+  pip install -r requirements.txt
+  
+  If that fails, try:
+  pip3 install -r requirements.txt
+  
+  This downloads: Flask, BeautifulSoup, PyMuPDF, sentence-transformers (~2GB)
+  First time takes 5-10 minutes. Be patient.
+
+STEP 6 — Run the project
+--------------------------
+  You need 3 terminals open simultaneously:
+
+  Terminal 1 (Python knowledge store):
+    cd /path/to/odisha-rfp
+    python store/api.py
+    → Should say: Knowledge Store API → http://localhost:5001
+
+  Terminal 2 (Node.js backend):
+    cd /path/to/odisha-rfp/backend
+    npm run dev
+    → Should say: Odisha Gov AI Platform v4.0 → http://localhost:3001
+
+  Terminal 3 (React frontend):
+    cd /path/to/odisha-rfp/frontend
+    npm run dev
+    → Should say: Local: http://localhost:5173
+
+STEP 7 — Open the app
+-----------------------
+  Open your browser and go to: http://localhost:5173
+  
+  You should see the GoOdisha AI chat interface.
+  Try asking: "How do I apply for KALIA Yojana?"
+
+  ✅ Phase 1 complete! Basic web-search chatbot is working.
+
+
+=============================================================
+PHASE 2: BUILD THE LOCAL KNOWLEDGE STORE (1-2 hours)
+=============================================================
+This crawls all 14 Odisha govt websites and builds a local
+database — so queries are instant and don't need OpenAI.
+
+STEP 8 — Run the crawler (crawl ONE site first to test)
+---------------------------------------------------------
+  python crawler/crawl.py --site kalia.odisha.gov.in
+  
+  Watch the console. You'll see:
+  - Pages being crawled
+  - PDFs being downloaded and parsed
+  - Chunks being stored
+  
+  Takes about 5-10 minutes for one site.
+  
+  Then crawl all sites (takes 30-60 minutes):
+  python crawler/crawl.py
+  
+  Note: If a site blocks you, that's normal. The crawler will skip and continue.
+
+STEP 9 — Verify the knowledge store
+-------------------------------------
+  Open your browser: http://localhost:5001/stats
+  
+  You should see something like:
+  {
+    "total_chunks": 15234,
+    "by_type": { "html": 12000, "pdf": 3234 },
+    "by_site": { "odisha.gov.in": 5000, "kalia.odisha.gov.in": 2000 ... }
+  }
+  
+  Now ask the chatbot the same question again.
+  This time it will answer from local data — much faster!
+
+STEP 10 — Add your own PDFs
+-----------------------------
+  Download government PDFs from official sites:
+  - KALIA Guidelines: https://kalia.odisha.gov.in
+  - BSKY scheme details: https://bsky.odisha.gov.in
+  - Any Government Orders from relevant departments
+  
+  Put the PDF files in: store/documents/
+  
+  Then re-index:
+  POST http://localhost:5001/ingest   (use curl or Postman)
+  
+  OR run: python crawler/crawl.py --registry-only
+
+  ✅ Phase 2 complete! Local RAG is working.
+
+
+=============================================================
+PHASE 3: ENABLE VOICE (2-3 hours)
+=============================================================
+RFP requirement: Odia/Hindi/English speech in and out
+
+STEP 11 — Create a Google Cloud account
+-----------------------------------------
+  → Go to: https://console.cloud.google.com
+  → Sign in with Google account
+  → Click "New Project" → name it "odisha-gov-ai"
+  → Select the project
+
+STEP 12 — Enable Speech-to-Text API
+--------------------------------------
+  In Google Cloud Console:
+  → Left menu → "APIs & Services" → "Enable APIs and Services"
+  → Search for "Cloud Speech-to-Text API"
+  → Click it → Click "ENABLE"
+
+STEP 13 — Enable Text-to-Speech API
+--------------------------------------
+  Same process:
+  → Search for "Cloud Text-to-Speech API"
+  → Click → "ENABLE"
+
+STEP 14 — Enable Translation API
+----------------------------------
+  → Search for "Cloud Translation API"
+  → Click → "ENABLE"
+
+STEP 15 — Create API credentials
+----------------------------------
+  → Left menu → "APIs & Services" → "Credentials"
+  → Click "+ CREATE CREDENTIALS" → "API Key"
+  → Copy the key (starts with AIza...)
+  
+  You can use ONE key for all three APIs.
+
+STEP 16 — Add keys to .env
+---------------------------
+  Open backend/.env and add:
+  
+  GOOGLE_STT_KEY=AIza-your-key-here
+  GOOGLE_TTS_KEY=AIza-your-key-here      ← same key works
+  GOOGLE_TRANSLATE_KEY=AIza-your-key-here ← same key works
+
+STEP 17 — Restart backend and test voice
+-----------------------------------------
+  Restart Terminal 2 (press Ctrl+C then: npm run dev)
+  
+  In the chat UI, you should now see a 🎤 microphone button.
+  Hold it and speak in Odia or Hindi.
+  The system will transcribe, answer, and offer audio playback.
+  
+  ✅ Phase 3 complete! Voice is working.
+
+
+=============================================================
+PHASE 4: ENABLE WHATSAPP (1 day)
+=============================================================
+RFP requirement: WhatsApp API integration
+
+STEP 18 — Create a Meta Developer account
+------------------------------------------
+  → Go to: https://developers.facebook.com
+  → Sign in → "Create App"
+  → Select "Business" type
+  → Name it "GoOdisha AI"
+
+STEP 19 — Add WhatsApp to your app
+-------------------------------------
+  → In your app dashboard → "Add Products" → Find "WhatsApp" → "Set Up"
+  → You'll see: Phone Number ID, WABA ID, Temporary Access Token
+
+STEP 20 — Get a permanent token
+---------------------------------
+  Temporary token expires in 24 hours. For permanent:
+  → Meta Business Settings → System Users → Create system user
+  → Assign your WhatsApp app → Generate token
+  → Copy the permanent token
+
+STEP 21 — Set up ngrok for local testing
+------------------------------------------
+  WhatsApp needs a public HTTPS URL to send you messages.
+  For local testing use ngrok:
+  
+  → Download ngrok: https://ngrok.com
+  → Run: ngrok http 3001
+  → Copy the URL like: https://abc123.ngrok-free.app
+
+STEP 22 — Configure webhook
+-----------------------------
+  In Meta Developer Console → WhatsApp → Configuration:
+  → Webhook URL: https://abc123.ngrok-free.app/api/whatsapp/webhook
+  → Verify Token: (must match WHATSAPP_VERIFY_TOKEN in your .env)
+  → Subscribe to: "messages"
+
+STEP 23 — Add to .env
+-----------------------
+  WHATSAPP_TOKEN=your-permanent-token
+  WHATSAPP_PHONE_NUMBER_ID=your-phone-number-id
+  WHATSAPP_VERIFY_TOKEN=odisha-verify-2024
+
+STEP 24 — Test WhatsApp
+------------------------
+  Send a WhatsApp message to your test number.
+  You should get a reply from the bot.
+  
+  ✅ Phase 4 complete! WhatsApp is working.
+
+
+=============================================================
+PHASE 5: PRODUCTION DEPLOYMENT (1-2 weeks, with DevOps help)
+=============================================================
+For live government deployment — requires DevOps/cloud expertise
+
+STEP 25 — Choose MeitY-approved cloud provider
+------------------------------------------------
+  The RFP requires hosting on MeitY-empanelled cloud.
+  Options (all MeitY approved):
+  
+  A) Google Cloud Platform
+     → Mumbai region (asia-south1) + Delhi (asia-south2) for DR
+     → Apply at: https://cloud.google.com/apigee/docs/meit-y
+  
+  B) Microsoft Azure
+     → Central India + South India regions
+  
+  C) NIC Cloud (preferred for state projects)
+     → Contact: https://niccloud.nic.in
+     → Apply for NIC cloud account through your department
+  
+  → Recommended for this RFP: Google Cloud (Gemini + STT/TTS all native)
+
+STEP 26 — Switch LLM to Gemini (MeitY compliant)
+--------------------------------------------------
+  OpenAI sends data to US servers. For govt deployment:
+  
+  In backend/.env:
+    LLM_PROVIDER=gemini
+    GOOGLE_PROJECT_ID=your-gcp-project
+    GOOGLE_LOCATION=asia-south1
+  
+  Follow Google Vertex AI setup:
+  → https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform
+
+STEP 27 — Set up PostgreSQL + pgvector
+----------------------------------------
+  Replace SQLite with production database:
+  
+  On Google Cloud:
+  → Cloud SQL → Create Instance → PostgreSQL 16
+  → Enable pgvector extension: CREATE EXTENSION vector;
+  → Migrate data from SQLite using scripts/migrate.js
+
+STEP 28 — Set up Redis cache
+------------------------------
+  → Google Cloud → Memorystore → Redis
+  → Update REDIS_URL in .env
+
+STEP 29 — Set up CMEK encryption
+----------------------------------
+  → Google Cloud → Security → Key Management
+  → Create a keyring → Create key
+  → Use for Cloud SQL encryption and Storage encryption
+
+STEP 30 — Configure VPC and firewall
+--------------------------------------
+  → Google Cloud → VPC Network
+  → Create private VPC
+  → No public internet egress for data
+  → Allow only known IP ranges
+
+STEP 31 — Deploy with Kubernetes
+----------------------------------
+  → Google Kubernetes Engine (GKE)
+  → Deploy 3 services: frontend, backend, python-store
+  → Set up auto-scaling, health checks, rolling updates
+
+STEP 32 — Set up CI/CD pipeline
+---------------------------------
+  → Google Cloud Build or GitHub Actions
+  → Automatic deployment on code push
+  → Staging environment for testing
+
+STEP 33 — Security audit
+--------------------------
+  → Hire CERT-In empanelled auditor for penetration testing
+  → Get STQC certification if required
+  → Document all security controls for RFP submission
+
+STEP 34 — Set up monitoring
+-----------------------------
+  → Google Cloud Monitoring → Create dashboards
+  → Alerts for: high error rate, slow responses, low confidence queries
+  → Uptime checks every 60 seconds
+
+  ✅ Phase 5 complete! Production deployment ready.
+
+
+=============================================================
+PHASE 6: ADVANCED FEATURES (ongoing)
+=============================================================
+
+STEP 35 — Neo4j knowledge graph
+---------------------------------
+  Current: SQLite flat table (works for dev)
+  Production: Neo4j for true graph queries
+  
+  → Download Neo4j Community: https://neo4j.com/download
+  → OR use Neo4j AuraDB (managed cloud): https://neo4j.com/cloud/platform/aura-graph-database
+  → Migrate data using scripts/migrate_to_neo4j.js (build this)
+
+STEP 36 — Fine-tune embedding model on Odia text
+--------------------------------------------------
+  Current: Generic English embedding model (e5-small-v2)
+  Better: Fine-tuned on Odia government text
+  
+  Steps:
+  1. Collect 10,000+ Odia sentence pairs from govt websites
+  2. Use sentence-transformers training: https://www.sbert.net/docs/training/overview.html
+  3. Fine-tune e5-small-v2 on Odia pairs
+  4. Replace model in store/search.py
+
+STEP 37 — E-Office integration
+--------------------------------
+  → Get E-Office API documentation from NIC
+  → Build connector in backend/services/eOfficeConnector.js
+  → Set up webhook to auto-ingest new GOs
+  → Build two-way bridge (read docs, write summaries)
+
+STEP 38 — Automated crawl scheduling
+--------------------------------------
+  Current: Manual crawl (python crawler/crawl.py)
+  Production: Apache Airflow
+  
+  → Install Airflow: https://airflow.apache.org
+  → Create DAG for daily crawl
+  → Set up change detection (hash comparison)
+  → Alert admin when source page changes
+
+STEP 39 — IVR (voice call) integration
+----------------------------------------
+  For citizens without smartphones:
+  → Integrate with Exotel or Ozonetel (India-based IVR providers)
+  → Citizen calls government helpline number
+  → IVR captures voice → STT → RAG query → TTS → voice response
+
+STEP 40 — Analytics dashboard
+-------------------------------
+  → Build React admin dashboard at /admin
+  → Show: query volume, top queries, low-confidence rate, language distribution
+  → Content gap analysis: queries with no local results
+  → Export reports for government review
+
+=============================================================
+SUMMARY: WHAT YOU NEED TO BUY/SIGN UP FOR
+=============================================================
+
+Service             | Cost          | Where
+--------------------|---------------|---------------------------
+OpenAI API          | ~$0.01/query  | platform.openai.com (dev)
+Google Cloud        | ~$200/month   | console.cloud.google.com
+  - Speech-to-Text  | $0.006/min    | (included in Cloud)
+  - Text-to-Speech  | $4/million    | (included in Cloud)
+  - Translation API | $20/million   | (included in Cloud)
+  - Gemini via      | $0.007/1K tok | (MeitY compliant)
+    Vertex AI       |               |
+WhatsApp Business   | Free for 1000 | developers.facebook.com
+  Cloud API         | conv/month    |
+NIC Cloud (prod)    | Govt pricing  | niccloud.nic.in
+Neo4j AuraDB        | Free tier     | neo4j.com/cloud
+  (knowledge graph) | available     |
+Ngrok (testing)     | Free          | ngrok.com
+Domain + SSL        | ~₹1000/year   | Any registrar
+
+=============================================================
+IMMEDIATE NEXT STEPS (do these TODAY)
+=============================================================
+
+1. Run Phase 1 (Steps 1-7) — get it working locally
+2. Get Google Cloud account (Step 11) — free $300 credit for new accounts
+3. Enable STT/TTS/Translation APIs (Steps 12-15) — free within limits
+4. Contact NIC for cloud hosting account if this is for actual RFP submission
+
+For RFP submission you will also need:
+- Company registration / empanelment
+- ISO 27001 or equivalent security certification
+- References from similar govt projects
+- Detailed project plan and SLA commitments

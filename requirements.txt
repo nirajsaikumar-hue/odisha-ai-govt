@@ -1,0 +1,26 @@
+# Odisha Gov AI v3 — Python dependencies
+# Install: pip install -r requirements.txt
+
+# Web framework
+flask==3.0.3
+
+# Web crawling
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# PDF extraction (PyMuPDF is better than pypdf)
+PyMuPDF==1.24.3
+pypdf==6.12.0
+
+# Embeddings (local, no API key)
+sentence-transformers==3.0.0
+transformers==4.40.0
+torch==2.3.0
+
+# Image OCR
+pytesseract==0.3.13
+pillow==10.2.0
+
+# Utilities
+python-dotenv==1.0.1
